@@ -1,0 +1,103 @@
+/* Base */
+:root {
+  --bg: #0b0f10;
+  --card: #12181a;
+  --muted: #7b8a8c;
+  --text: #e5eff1;
+  --primary: #12b886; /* green */
+  --primary-600: #0fa57a;
+  --primary-700: #0b8f69;
+  --ring: rgba(18, 184, 134, 0.35);
+  --border: #1f2a2e;
+  --shadow: rgba(0, 0, 0, 0.35);
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; }
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+  color: var(--text);
+  background: radial-gradient(1000px 600px at 20% -10%, rgba(18,184,134,0.12), transparent),
+              radial-gradient(800px 500px at 100% 0%, rgba(18,184,134,0.08), transparent),
+              var(--bg);
+  line-height: 1.6;
+}
+
+/* Layout helpers */
+.container { width: min(1100px, 92%); margin: 0 auto; }
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 8px 30px var(--shadow);
+}
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; }
+@media (max-width: 760px) {
+  .grid-2, .grid-3 { grid-template-columns: 1fr; }
+}
+
+/* Header */
+.site-header {
+  position: sticky; top: 0; z-index: 10;
+  backdrop-filter: saturate(1.2) blur(8px);
+  background: rgba(11,15,16,0.7);
+  border-bottom: 1px solid var(--border);
+}
+.header-inner { display: flex; align-items: center; justify-content: space-between; padding: 14px 0; }
+.logo { color: var(--text); text-decoration: none; font-weight: 700; font-size: 1.1rem; letter-spacing: 0.3px; }
+.nav a { color: var(--muted); text-decoration: none; margin-left: 18px; padding: 8px 10px; border-radius: 8px; }
+.nav a:hover { color: var(--text); background: rgba(255,255,255,0.04); }
+.nav .active { color: var(--text); background: rgba(18,184,134,0.12); }
+
+/* Hero */
+.hero { padding: 64px 0 36px; }
+.hero-inner { text-align: center; }
+.hero h1 { font-size: clamp(1.8rem, 3.6vw, 3rem); line-height: 1.15; margin: 0 0 14px; }
+.hero p { color: var(--muted); margin: 0 auto 22px; max-width: 720px; }
+.hero-cta { display: inline-flex; gap: 12px; }
+
+/* Features */
+.features { padding: 26px 0 50px; }
+.features-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.features .card h3 { margin-top: 0; }
+@media (max-width: 900px) { .features-grid { grid-template-columns: 1fr; } }
+
+/* CTA section */
+.cta { padding: 32px 0 70px; }
+.cta-inner { text-align: center; }
+
+/* Page header */
+.page-header { padding: 36px 0 16px; }
+.page-header h1 { margin: 0 0 8px; }
+.page-header p { color: var(--muted); margin: 0; }
+
+/* Forms */
+.form-section { padding: 8px 0 60px; }
+.form .field { display: flex; flex-direction: column; gap: 8px; }
+.form label { font-weight: 600; }
+.form input, .form select, .form textarea {
+  background: #0e1416;
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px 12px;
+  outline: none;
+}
+.form input:focus, .form select:focus, .form textarea:focus { border-color: var(--primary); box-shadow: 0 0 0 4px var(--ring); }
+.form .actions { display: flex; gap: 10px; justify-content: flex-end; margin-top: 6px; }
+
+/* Buttons */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 16px; border-radius: 12px; text-decoration: none; font-weight: 600; transition: 150ms ease; border: 1px solid transparent; }
+.btn-primary { background: var(--primary); color: #04261f; }
+.btn-primary:hover { background: var(--primary-600); }
+.btn-primary:active { background: var(--primary-700); }
+.btn-outline { background: transparent; color: var(--text); border-color: var(--border); }
+.btn-outline:hover { border-color: var(--primary); color: var(--text); box-shadow: 0 0 0 4px var(--ring); }
+
+/* Footer */
+.site-footer { border-top: 1px solid var(--border); padding: 18px 0; }
+.footer-inner { display: flex; align-items: center; justify-content: space-between; }
+.footer-nav a { color: var(--muted); text-decoration: none; margin-left: 16px; }
+.footer-nav a:hover { color: var(--text); }

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Réserver un terrain • FootReserve</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">FootReserve</a>
+      <nav class="nav">
+        <a href="index.html">Accueil</a>
+        <a href="reserver.html" class="active">Réserver</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1>Réserver un terrain</h1>
+        <p>Remplissez le formulaire ci-dessous pour bloquer votre créneau.</p>
+      </div>
+    </section>
+
+    <section class="container form-section">
+      <form class="card form" action="confirmation.html" method="get">
+        <div class="grid-2">
+          <div class="field">
+            <label for="nom">Nom</label>
+            <input id="nom" name="nom" type="text" required />
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" required />
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="field">
+            <label for="tel">Téléphone</label>
+            <input id="tel" name="tel" type="tel" placeholder="06 12 34 56 78" />
+          </div>
+          <div class="field">
+            <label for="joueurs">Nombre de joueurs</label>
+            <input id="joueurs" name="joueurs" type="number" min="2" max="22" value="10" />
+          </div>
+        </div>
+
+        <div class="grid-3">
+          <div class="field">
+            <label for="date">Date</label>
+            <input id="date" name="date" type="date" required />
+          </div>
+          <div class="field">
+            <label for="heure">Heure de début</label>
+            <input id="heure" name="heure" type="time" required />
+          </div>
+          <div class="field">
+            <label for="duree">Durée</label>
+            <select id="duree" name="duree" required>
+              <option value="60">60 min</option>
+              <option value="90">90 min</option>
+              <option value="120">120 min</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div class="field">
+            <label for="type">Type de terrain</label>
+            <select id="type" name="type" required>
+              <option value="5">Foot à 5</option>
+              <option value="7">Foot à 7</option>
+              <option value="11">Foot à 11</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="terrain">Terrain</label>
+            <select id="terrain" name="terrain">
+              <option value="a">Terrain A</option>
+              <option value="b">Terrain B</option>
+              <option value="c">Terrain C</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="commentaires">Commentaires</label>
+          <textarea id="commentaires" name="commentaires" rows="4" placeholder="Besoin de chasubles, préférences..." ></textarea>
+        </div>
+
+        <div class="actions">
+          <a class="btn btn-outline" href="index.html">Annuler</a>
+          <button class="btn btn-primary" type="submit">Confirmer la réservation</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> FootReserve. Tous droits réservés.</p>
+      <nav class="footer-nav">
+        <a href="index.html">Accueil</a>
+        <a href="reserver.html" class="active">Réserver</a>
+      </nav>
+    </div>
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

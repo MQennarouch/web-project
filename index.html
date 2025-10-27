@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FootReserve • Réservation de terrain de foot</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">FootReserve</a>
+      <nav class="nav">
+        <a href="index.html" class="active">Accueil</a>
+        <a href="reserver.html">Réserver</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <h1>Réservez votre terrain de foot en quelques clics</h1>
+        <p>Trouvez un créneau, choisissez votre terrain, confirmez. C'est simple, rapide et disponible 7j/7.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="reserver.html">Réserver maintenant</a>
+          <a class="btn btn-outline" href="#infos">En savoir plus</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="infos" class="features">
+      <div class="container features-grid">
+        <div class="card">
+          <h3>Terrains de qualité</h3>
+          <p>Pelouses synthétiques entretenues, éclairage nocturne et vestiaires propres.</p>
+        </div>
+        <div class="card">
+          <h3>Réservation flexible</h3>
+          <p>Choisissez la date, l'heure et la durée qui vous conviennent le mieux.</p>
+        </div>
+        <div class="card">
+          <h3>Paiement sur place</h3>
+          <p>Pas de prise de tête. Payez à l'accueil le jour de votre match.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container cta-inner">
+        <h2>Prêt à jouer ?</h2>
+        <a class="btn btn-primary" href="reserver.html">Trouver un créneau</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> FootReserve. Tous droits réservés.</p>
+      <nav class="footer-nav">
+        <a href="index.html">Accueil</a>
+        <a href="reserver.html">Réserver</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

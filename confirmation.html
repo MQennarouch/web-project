@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Confirmation • FootReserve</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">FootReserve</a>
+      <nav class="nav">
+        <a href="index.html">Accueil</a>
+        <a href="reserver.html">Réserver</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <h1>Merci pour votre réservation !</h1>
+        <p>Nous avons bien reçu votre demande. Un email de confirmation vous sera envoyé si nécessaire.</p>
+      </div>
+    </section>
+
+    <section class="container">
+      <div class="card">
+        <p>Vous pouvez revenir à l'accueil ou effectuer une nouvelle réservation.</p>
+        <div class="actions">
+          <a class="btn btn-outline" href="index.html">Retour à l'accueil</a>
+          <a class="btn btn-primary" href="reserver.html">Nouvelle réservation</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> FootReserve. Tous droits réservés.</p>
+      <nav class="footer-nav">
+        <a href="index.html">Accueil</a>
+        <a href="reserver.html">Réserver</a>
+      </nav>
+    </div>
+  </footer>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
